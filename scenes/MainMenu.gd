@@ -1,8 +1,8 @@
 extends Control
 
 # YOK signature seat: bottom-right of the window, inset by half the diameter.
-# Wide: 52px at 26px (-78/-78/-26/-26). Narrow (<=480px): 44px at 22px.
-const YOK_NARROW_MAX_WIDTH := 480.0
+# Wide: 52px at 26px (-78/-78/-26/-26). Narrow (<=700px): 44px at 22px.
+const YOK_NARROW_MAX_WIDTH := 700.0
 
 
 func _ready() -> void:
