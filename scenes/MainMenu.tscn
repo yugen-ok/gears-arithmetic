@@ -1,4 +1,4 @@
-[gd_scene load_steps=9 format=3 uid="uid://diq0bimd5x3yy"]
+[gd_scene load_steps=10 format=3 uid="uid://diq0bimd5x3yy"]
 
 [ext_resource type="Script" path="res://scenes/MainMenu.gd" id="1_hymuy"]
 [ext_resource type="Texture2D" uid="uid://bkdnuasnale6b" path="res://art/bg.png" id="2_38e6s"]
@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://ctbxqyuwqms2t" path="res://reso/icons/settings.tres" id="5_mncmw"]
 [ext_resource type="Texture2D" uid="uid://peo3vc4uadnq" path="res://reso/icons/rankings.tres" id="6_th6n5"]
 [ext_resource type="Texture2D" uid="uid://pwkwk2al47wc" path="res://reso/icons/credits.tres" id="7_f51lu"]
+[ext_resource type="Texture2D" uid="uid://b8yokcoin80yu" path="res://art/yok-medallion-80.png" id="8_yokcn"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_n3biw"]
 shader = ExtResource("4_rd6xk")
@@ -141,5 +142,27 @@ texture_focused = ExtResource("6_th6n5")
 ignore_texture_size = true
 stretch_mode = 5
 
+
+[node name="YokCoin" type="TextureButton" parent="."]
+custom_minimum_size = Vector2(52, 52)
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -72.0
+offset_top = -72.0
+offset_right = -16.0
+offset_bottom = -16.0
+grow_horizontal = 0
+grow_vertical = 0
+tooltip_text = "More games by Yugen (yugen-ok.itch.io)"
+focus_mode = 0
+texture_normal = ExtResource("8_yokcn")
+ignore_texture_size = true
+stretch_mode = 5
+
 [connection signal="pressed" from="VBoxContainer/DotMode" to="." method="_on_dot_mode_pressed"]
 [connection signal="pressed" from="VBoxContainer/ShootMode" to="." method="_on_shoot_mode_pressed"]
+[connection signal="pressed" from="YokCoin" to="." method="_on_yok_coin_pressed"]

@@ -17,3 +17,9 @@ func _on_shoot_mode_pressed() -> void:
 	Sfx.play_sound('Click')
 	
 	get_tree().change_scene_to_file("res://scenes/Main.tscn")
+
+
+func _on_yok_coin_pressed() -> void:
+	# Same signature as the other Yugen games: the coin lives on the
+	# title screen and opens the itch catalogue in a new tab / browser.
+	OS.shell_open("https://yugen-ok.itch.io")
